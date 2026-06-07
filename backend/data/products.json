@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "sku": "P001",
+    "name": "Office Chair",
+    "category": "Furniture",
+    "price": 2500,
+    "stock": 35,
+    "active": true
+  },
+  {
+    "id": 2,
+    "sku": "P002",
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 490,
+    "stock": 28,
+    "active": true
+  },
+  {
+    "id": 3,
+    "sku": "P003",
+    "name": "Wireless Headphone",
+    "category": "Electronics",
+    "price": 2490,
+    "stock": 29,
+    "active": true
+  },
+  {
+    "id": 4,
+    "sku": "P004",
+    "name": "Keyboard",
+    "category": "Electronics",
+    "price": 1490,
+    "stock": 43,
+    "active": true
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Admin User",
+    "email": "admin@minibiz.com",
+    "password": "$2b$10$Pw469agEW.IHWfvDHjYhROklhvaIo14oub/QcFM3iqGS6iTZrBYMa",
+    "role": "Admin"
+  },
+  {
+    "id": 2,
+    "name": "Sales User",
+    "email": "sales@minibiz.com",
+    "password": "$2b$10$nVogkZB4mlVE210hILHlN.wzaymQYF/oxdcUbEMRGFoNvDNz0YTEq",
+    "role": "Sales"
+  },
+  {
+    "id": 3,
+    "name": "Viewer User",
+    "email": "viewer@minibiz.com",
+    "password": "$2b$10$sG/X4CZTqdflMhIvLSo8W.BgkO8FRO9qHaVHkLfDkAMmvzCmZDL8S",
+    "role": "Viewer"
+  }
+]

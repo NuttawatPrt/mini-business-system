@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "ABC Company",
+    "email": "contact@abccompany.com",
+    "phone": "02-111-2222",
+    "address": "Bangkok, Thailand",
+    "type": "Company",
+    "active": true
+  },
+  {
+    "id": 2,
+    "name": "Blue Ocean Co., Ltd.",
+    "email": "sales@blueocean.co.th",
+    "phone": "02-333-4444",
+    "address": "Nonthaburi, Thailand",
+    "type": "Company",
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "Green Tech Solutions",
+    "email": "hello@greentech.io",
+    "phone": "02-555-6666",
+    "address": "Pathum Thani, Thailand",
+    "type": "Company",
+    "active": true
+  }
+]

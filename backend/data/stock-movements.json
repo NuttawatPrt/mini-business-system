@@ -1,0 +1,15 @@
+[
+  { "id": 1780847100001, "date": "2026-06-01", "type": "OUT", "reference": "SO0001", "product": "Keyboard", "quantity": 2 },
+  { "id": 1780847100002, "date": "2026-06-01", "type": "OUT", "reference": "SO0001", "product": "Wireless Mouse", "quantity": 3 },
+  { "id": 1780847100003, "date": "2026-06-02", "type": "OUT", "reference": "SO0002", "product": "Office Chair", "quantity": 2 },
+  { "id": 1780847100004, "date": "2026-06-04", "type": "OUT", "reference": "SO0004", "product": "Office Chair", "quantity": 1 },
+  { "id": 1780847100005, "date": "2026-06-04", "type": "OUT", "reference": "SO0004", "product": "Wireless Headphone", "quantity": 2 },
+  { "id": 1780847100006, "date": "2026-06-06", "type": "OUT", "reference": "SO0006", "product": "Wireless Mouse", "quantity": 5 },
+  { "id": 1780847100007, "date": "2026-06-06", "type": "OUT", "reference": "SO0006", "product": "Office Chair", "quantity": 2 },
+  { "id": 1780847100008, "date": "2026-06-07", "type": "OUT", "reference": "SO0007", "product": "Wireless Headphone", "quantity": 3 },
+  { "id": 1780847100009, "date": "2026-06-08", "type": "OUT", "reference": "SO0008", "product": "Office Chair", "quantity": 1 },
+  { "id": 1780847100010, "date": "2026-06-08", "type": "OUT", "reference": "SO0008", "product": "Keyboard", "quantity": 2 },
+  { "id": 1780847100011, "date": "2026-06-08", "type": "OUT", "reference": "SO0008", "product": "Wireless Mouse", "quantity": 4 },
+  { "id": 1780847100012, "date": "2026-06-10", "type": "OUT", "reference": "SO0010", "product": "Office Chair", "quantity": 3 },
+  { "id": 1780847100013, "date": "2026-06-10", "type": "OUT", "reference": "SO0010", "product": "Keyboard", "quantity": 1 }
+]
